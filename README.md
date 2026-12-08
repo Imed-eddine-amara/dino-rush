@@ -1,11 +1,21 @@
 # Dino Rush
 
+![Dino Rush gameplay](screenshot-play.png)
+
 An endless runner in the spirit of Chrome's offline dinosaur — rebuilt with a bit more
 life: a parallax pixel world that cycles through day, dusk, night and dawn, coins with
 combo multipliers, four power-ups, bird stomps, near-miss bonuses, meteors that leave
 burning craters, in-run missions, awards, a skin shop and a synthesised soundtrack.
 
-No build step, no dependencies, no asset files. Open `index.html` in a browser.
+No build step, no dependencies, no asset files. Open `index.html` in a browser, or serve
+the folder locally (recommended — `file://` blocks `localStorage` in some browsers, so
+your best score won't persist):
+
+```bash
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+<img src="screenshot-menu.png" alt="Dino Rush menu" width="420">
 
 ## Play
 
