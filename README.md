@@ -1,5 +1,7 @@
 # Dino Rush
 
+**▶ [Play it live](https://imed-eddine-amara.github.io/dino-rush/)**
+
 ![Dino Rush gameplay](screenshot-play.png)
 
 An endless runner in the spirit of Chrome's offline dinosaur — rebuilt with a bit more
